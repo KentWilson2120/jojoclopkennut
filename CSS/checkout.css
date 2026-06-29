@@ -1,0 +1,312 @@
+/* --- Styling untuk Kontainer Utama Halaman Checkout --- */
+#Checkout {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    min-height: 100vh; 
+    padding: 100px;
+    margin: 0px auto;
+    display: flex;
+    flex-direction: column;
+    background-image: url(../Images/Background/Products_Background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* --- Styling untuk Kotak Form Checkout --- */
+.checkout-form-section {
+    background-color: rgba(255, 255, 255, 0.9); 
+    box-shadow: 0 4px 12px rgba(0,0,0,1); 
+    border-radius: 20px;
+    padding: 60px; 
+    margin: 10px 100px 10px -29.5px; 
+    max-width: 800px;
+    width: 90%; 
+    height: 90%;
+}
+
+/* --- Styling untuk Kotak Struk Pembayaran --- */
+.receipt-section {
+    background-color: rgba(255, 255, 255, 0.9); 
+    box-shadow: 0 4px 12px rgba(0,0,0,1); 
+    border-radius: 20px;
+    padding: 60px; 
+    margin: 10px 50px 10px 33px; 
+    max-width: 800px;
+    width: 90%; 
+    height: 90%;
+}
+
+/* --- Styling untuk Judul Utama di Form --- */
+.checkout-form-section h2 {
+    color: #102C57;
+    font-family: 'Lexend', sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+/* --- Styling untuk Label Input --- */
+#purchaseForm label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #102C57;
+    font-size: 28px;
+    font-family: 'Lexend';
+}
+
+/* --- Styling untuk Semua Input Fields --- */
+#purchaseForm input[type="text"],
+#purchaseForm input[type="email"],
+#purchaseForm input[type="tel"],
+#purchaseForm textarea,
+#purchaseForm select,
+#purchaseForm input[type="number"] {
+    width: 100%; 
+    padding: 12px;
+    margin-bottom: 35px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 17px;
+    box-sizing: border-box;
+    font-family: 'Lexend'; 
+}
+
+/* --- Styling untuk Tampilan Total Harga --- */
+.total-price-display {
+    text-align: right;
+    font-size: 22px;
+    font-weight: bold;
+    color: #111a27;
+    margin-top: -10px;
+    margin-bottom: 25px;
+    font-family: 'Lexend';
+}
+
+/*
+ * Selector ini menargetkan sebuah elemen <span> yang berada DI DALAM 
+ * elemen lain yang memiliki kelas (class) 'total-price-display'.
+ */
+.total-price-display span {
+    color: #007bff; 
+}
+
+/* --- Styling untuk Tombol Submit --- */
+#purchaseForm button[type="submit"] {
+    background-color: #102C57;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    font-family: 'Lexend', sans-serif;
+}
+
+/* --- Styling untuk Tombol Submit saat Kursor di Atasnya (Hover) --- */
+#purchaseForm button[type="submit"]:hover {
+    background-color: #0d162e;
+}
+
+/* --- Aturan untuk Struk Pembayaran --- */
+.headingDetail {
+    font-family: 'Lexend';
+    font-size: 25px;
+}
+
+/* Secara default, bagian struk disembunyikan. 
+   JavaScript akan mengubah ini menjadi 'display: block' untuk menampilkannya. */
+#receiptSection {
+    display: none;
+}
+
+/* Styling judul utama pada struk. */
+.paymentRec {
+    color: #102C57;
+    font-family: 'Lexend', sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+/* Styling tabel pada struk. */
+.receipt-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #102C57;
+    border: 1px solid #102C57;
+    border-radius: 10px;     
+    overflow: hidden;    
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Styling untuk semua sel (header dan data) di dalam tabel. */
+.receipt-table th,
+.receipt-table td {
+    border: 1px solid #102C57;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+    font-family: 'Lexend', sans-serif;
+}
+
+/* Styling khusus untuk sel kolom kiri pada detail pembeli. */
+.leftPembeli {
+    font-weight: bold;
+    color: black;
+    background-color: #e9ecef;
+}
+
+/* Styling khusus untuk sel kolom kanan pada detail pembeli. */
+.rightPembeli {
+    color: black;
+    background-color: white;
+}
+
+/* Styling untuk header tabel (Produk, Harga, dll). */
+th {
+    background-color: #e9ecef;
+}
+
+/* Styling untuk sel data di dalam body tabel. */
+tbody tr td {
+    background-color: #fff;
+}
+
+/* Styling untuk bagian footer tabel (Total Pembayaran). */
+.receipt-table tfoot td {
+    background-color: #e9ecef;
+    font-weight: bold;
+    font-size: 18px;
+    border-top: 2px solid #ccc;
+}
+
+/* Styling untuk paragraf penutup. */
+.return-button {
+    background-color: #102C57;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    font-family: 'Lexend', sans-serif;
+}
+
+/* Styling untuk paragraf penutup, ketika hover */
+.return-button:hover {
+    background-color: #0d162e;
+}
+
+/* Styling untuk paragraf penutup. */
+.ending {
+    font-family: 'Lexend', sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* --- DESAIN RESPONSIVE (MEDIA QUERY) --- */
+/* Aturan di dalam blok ini hanya akan aktif jika lebar layar 1024px atau lebih kecil. */
+@media (max-width: 1024px) {
+    #Checkout {
+        padding: 80px 20px 30px 20px; 
+        min-height: auto; 
+    }
+
+    /* Menyesuaikan padding, margin, dan lebar untuk kotak form. */
+    .checkout-form-section {
+        padding: 60px;
+        margin: 15px auto 10px -38.4px; 
+        max-width: 95%;
+        height: auto; 
+    }
+
+    /* Menyesuaikan padding, margin, dan lebar untuk kotak struk. */
+    .receipt-section {
+        padding: 60px;
+        margin: 15px auto 10px -27px; 
+        max-width: 95%;
+        height: auto; 
+    }
+
+    /* Mengecilkan ukuran font judul. */
+    .checkout-form-section h2,
+    .paymentRec {
+        font-size: 55px;
+        margin-bottom: 60px;
+    }
+
+    /* Mengecilkan ukuran font dan properti lainnya agar sesuai dengan layar yang lebih kecil. */
+    #purchaseForm label {
+        font-size: 24px;
+    }
+
+    /* Menyesuaikan semua kolom input di dalam form untuk layar kecil. */
+    #purchaseForm input[type="text"],
+    #purchaseForm input[type="email"],
+    #purchaseForm input[type="tel"],
+    #purchaseForm textarea,
+    #purchaseForm select,
+    #purchaseForm input[type="number"] {
+        padding: 10px;
+        margin-bottom: 25px;
+        font-size: 16px;
+    }
+
+    /* Menyesuaikan tampilan total harga untuk layar kecil. */
+    .total-price-display {
+        font-size: 20px;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    /* Menyesuaikan ukuran tombol submit dan tombol kembali. */
+    #purchaseForm button[type="submit"],
+    .return-button {
+        padding: 12px 20px;
+        font-size: 18px;
+        margin-top: 25px;
+    }
+
+    /* Menyesuaikan sub-judul di bagian struk ('Detail Pembeli:', 'Detail Pesanan:'). */
+    .headingDetail {
+        font-size: 22px;
+        margin-top: 25px;
+        margin-bottom: 10px;
+    }
+
+    /* Menyesuaikan sel tabel (header dan data) di struk pembayaran. */
+    .receipt-table th,
+    .receipt-table td {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    /* Menyesuaikan sel di bagian footer tabel (baris Total Pembayaran). */
+    .receipt-table tfoot td {
+        font-size: 17px;
+    }
+
+    /* Menyesuaikan teks penutup di bagian akhir struk. */
+    .ending {
+        font-size: 20px;
+        padding-bottom: 15px;
+    } 
+} 

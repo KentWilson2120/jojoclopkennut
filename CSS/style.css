@@ -1,0 +1,656 @@
+/* Mendefinisikan font kustom bernama 'Lexend' */
+@font-face {
+    src: url('../Fonts/Lexend/Lexend-VariableFont_wght.ttf') format(ttf);
+    font-family: 'Lexend';
+    font-style: normal;
+    font-weight: normal;   
+}
+
+/* Mendefinisikan font kustom bernama 'Ovo' */
+@font-face {
+    src: url('../Fonts/Ovo/Ovo-Regular.ttf') format(ttf);
+    font-family: 'Ovo';
+    font-style: normal;
+    font-weight: normal;   
+}
+ 
+/* Mendefinisikan font kustom bernama 'Pinyon Script' */
+@font-face {
+    src: url('../Fonts/Pinyon_Script/PinyonScript-Regular.ttf') format(ttf);
+    font-family: 'Pinyon Script';
+    font-style: normal;
+    font-weight: normal;   
+}
+
+/*reset dasar untuk menghapus margin dan padding default yang diberikan oleh browser. */
+html, body {
+    margin: 0;
+    padding: 0;
+}
+ 
+/* Styling elemen dengan kelas 'main-navigation' */
+.main-navigation {
+    background-color: #102C57;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    left: 0;
+    top: 0;
+    padding: 35px 0;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+}
+ 
+/* Styling  daftar (<ul>) di dalam navigasi */
+.main-navigation ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 320px;
+    margin: 0;
+    padding: 0;
+}
+ 
+/* Styling link (<a>) di dalam navigasi */
+.main-navigation li a {
+    color: white; 
+    font-family: 'Lexend';
+    font-size: 35px;
+    font-weight: lighter;
+    text-decoration: none; 
+    color: #aaa;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+ 
+/* Styling link saat kursor mouse berada di atasnya (:hover) */
+.main-navigation li a:hover {
+    color: white
+}
+
+/* ID ini digunakan untuk memberi warna putih pada link tertentu secara default, menimpa warna abu-abu. */
+#HA {
+    color: white;
+}
+ 
+#PA {
+    color: white;
+}
+ 
+#AA {
+    color: white;
+}
+
+
+#main-brand {
+    margin-top: 100px;
+}
+
+/* Styling Bagian Atas Halaman Utama */
+#Home-Top {
+    background-image: url(../Images/Background/Home_Top.png);
+    background-position: center;
+    background-size: cover;
+    min-width: 100vh;
+    min-height: 100vh;
+    padding-top: 60px;
+    position: relative;
+}
+  
+/* styling Logo Kafe */
+#Logo-Cafe {
+    height: auto;
+    position: absolute;
+    right: 100px;
+    top: 22%;
+    width: 29%;
+}
+ 
+/*Styling Judul Merek Utama */
+#main-brand {
+    color: #111a27;
+    font-family: 'Lexend';
+    font-size: 50px;
+    margin-left: 3%;
+    bottom: 400px;
+    position: absolute;
+}
+  
+/* Styling Slogan */
+#slogan {
+    color: #111a27 ;
+    font-family: 'Ovo';
+    font-size: 50px;
+    margin-left: 3%;
+    top: 45%;
+    position: absolute;
+    width: max-content;
+}
+  
+#slogan span {
+    font-family: Pinyon Script;
+}
+  
+/* Styling Bagian Tengah Halaman Utama (dengan Video) */
+#Home-Mid {
+    align-items: center;
+    display: flex;
+    flex-wrap: nowrap;
+    height: 100vh;
+    justify-content: space-around;
+    padding: 50px 8%;
+    position: relative;
+    overflow: hidden;
+}
+  
+/* Styling Kartu Fitur */
+.fitur {
+    color: white;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-family: Lexend;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 300px;
+    padding: 3%;
+    position: relative;
+    text-align: center;
+    z-index: 1;
+}
+  
+.fitur img {
+    margin-bottom: 15px;
+    height: auto;
+    width: 100px;
+}
+  
+/* Styling  Latar Belakang Video */
+.video-background {
+    height: 100%;
+    left: 0;
+    top: 0;
+    width: 100%;
+    position: absolute;
+    overflow: hidden;
+    transform: scale(1.8);
+    z-index: 0;
+}
+  
+/* Styling background Video terfokus ke Video itu sendiri */
+.video-background video {
+    min-width: 100%;
+    min-height: 100%;
+    left: 0;
+    top: 0;
+    object-fit: cover;
+    position: absolute;  
+}
+  
+/* styling di Atas Video */
+.video-overlay {
+    background-color: rgba(0, 0, 0, 0.703);
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+}
+  
+/* Styling Bagian Bawah Halaman Utama (dengan Gambar) */
+#Home-Bottom {
+    background-image: url(../Images/Background/Home_Bottom.png);
+    background-position: center;
+    background-size: cover;
+    min-width: 100vh;
+    min-height: 100vh;
+    padding-top: 180px;
+    position: relative;
+}
+ 
+/* Styling Bagian Bawah Halaman Utama terfokus ke paragraf */
+#Home-Bottom p {
+    color: #111a27 ;
+    font-family: 'Ovo';
+    font-size: 30px;
+    font-weight: bold;
+    text-align: right;
+    margin-left: 48%;
+    position: absolute;
+    top: 30%;
+    width: max-content;
+}
+  
+/* Styling font */
+#Home-Time {
+    font-family: 'Lexend';
+}
+
+/* Styling body daripada product.html*/
+#Products {
+    background-image: url(../Images/Background/Products_Background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding-top: 120px;
+    position: relative;
+    width: 100%; 
+}
+
+/* Styling border daripada produk dan ketika kursor menyentuh border(hover)*/ 
+.purchBtn-Class {
+    display: inline-block;
+    position: fixed;
+    margin-top: 25%;
+    margin-left: 89%;
+    padding: 60px 60px;
+    border: none;
+    border-radius: 60px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,1.3);
+    transition: background-color 0.3s ease;
+    opacity: 0.4;
+    z-index: 3;
+    background-image: url('../Images/Logo and Icon/Bag_Blue.png');
+    background-size: 70px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.purchBtn-Class:hover {
+    background-color: rgba(16, 44, 87);
+    opacity: 1;
+    transform: scale(1.01);
+    background-image: url('../Images/Logo and Icon/Bag_White.png');
+    background-size: 70px;
+}
+
+/* Styling background border,gambar,font di dalam border dan ketika border lewati oleh kursor */
+.prod {
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 12px rgba(0,0,0,1);
+    border-radius: 20px;
+    align-items: center;
+    display: flex;
+    gap: 35px;
+    margin: 20px auto;
+    max-width: 90%;
+    padding: 20px 40px;
+    transition: transform 0.2s ease;
+}
+
+.prod:hover {
+    transform: scale(1.01);
+}
+
+.prod-img img {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 703);
+    border: 4px solid #152347;
+    border-radius: 15px;
+    margin-bottom: -50px;
+    height: 200px;
+    width: 180px;
+    object-fit: cover;
+}
+
+.prod-info {
+    flex: 1;
+}
+
+.prod-name {
+    color: #111a27;
+    font-family: 'Lexend';
+    font-size: 33px;
+    font-weight: 700;
+    margin-bottom: 5px; 
+}
+
+.prod-desc {
+    color: #000000;
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 8px 0;   
+}
+
+.prod-price {
+    color: #000;
+    font-size: 23px;
+    font-weight: bolder;
+    margin-top: 8px;
+}
+
+.prod-rate {
+    color: #333;
+    font-size: 18px;
+    margin-top: 5px;
+}
+  
+/* Styling bagian atas halaman 'About' */
+#About-Top {
+    background-image: url(../Images/Background/About_Top.png);
+    background-position: center;
+    background-size: cover;
+    min-width: 100vh;
+    min-height: 100vh;
+    margin-top: 100px;
+    padding-top: 20px;
+    position: relative;  
+}
+
+/* Styling font */
+#About-History {
+    color:#111a27 ;
+    font-family: 'Ovo';
+    font-size: 25px;
+    font-weight: bold;
+    margin-left: 37%;
+    text-align: right;
+    top: 14%;
+    position: absolute;
+    width: max-content;
+}
+ 
+/* Styling font khusus (span) */
+#About-History span {
+    font-family: 'Lexend';
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+#About-History span1 {
+    font-family: 'Pinyon Script';
+    font-size: 45px;
+    font-weight: bolder;
+    margin-right: 15%;
+}
+
+#About-History span2 {
+    font-family: 'Pinyon Script';
+    font-size: 45px;
+    font-weight: bolder;
+}
+  
+/* Styling bagian tengah halaman 'About' */
+#About-Mid {
+    background-color: #dac0a3 ;
+    background-position: center;
+    background-size: cover;
+    min-width: 100vh;
+    min-height: 100vh;
+    padding-top: 20px;
+    position: relative;   
+}
+  
+/* Styling font halaman 'Quote' */
+#About-Quote {
+    color: black;
+    font-family: 'Ovo';
+    font-size: 42px ;
+    margin-top: 12%;
+    text-align: center;
+}
+
+/* Styling font halaman 'yapping' */
+#About-Yapping {
+    font-family: 'Lexend';
+    font-size: 25px;
+    text-align: center;
+}
+  
+/* Styling bagian Akhir halaman 'About' */
+#About-Bottom {
+    background-image: url(../Images/Background/About_Bottom.png);
+    background-position: center;
+    background-size: cover;
+    min-width: 100vh;
+    min-height: 100vh;
+    padding-top: 20px;
+    position: relative;
+}   
+  
+/* Styling font halaman 'About-End' */
+#About-End {
+    color: #111a27 ;
+    font-family: 'Ovo';
+    font-size: 57px;
+    margin-left: 3%;
+    position: absolute;
+    top: 35%;
+    width: max-content;
+}
+  
+#About-End span {
+    font-family: 'Pinyon Script';
+}
+  
+#About-End span1 {
+    font-family: 'Lexend';
+}
+  
+#About-Quote span1 {
+    font-family: 'Lexend';
+}
+  
+#About-Quote span2 {
+    font-family: 'Pinyon Script';
+}
+  
+/* Styling footer */
+footer {
+    color: #eee;
+    background-color: #102C57;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0px 0px 0px 0px;
+    padding: 5px 5px 40px 40px;
+}
+
+/* Styling font fotter */
+.foot-info,
+.foot-franchise {
+    font-family: 'Lexend';
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+   
+.foot-info h3 {
+    font-size: 20px;
+    font-weight: normal;
+}
+   
+.foot-info p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+   
+.foot-franchise ul {
+    list-style: none;
+    margin-left: 0;
+    padding: 0px;
+}
+   
+.foot-franchise li {
+    font-size: 23px;
+    margin-bottom: 8px;
+    padding-right: 40px;
+}
+   
+.foot-franchise {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+}
+   
+.foot-franchise .col1,
+.foot-franchise .col2,
+.foot-franchise .col3 {
+    list-style: none;
+    padding: 0px;
+}
+
+/* Styling keseluruhan HTML untuk membuat responsif pada layar tablet atau desktop lebih kecil<= 1024px */
+@media (max-width: 1024px) {
+
+
+    .main-navigation {
+        padding: 25px 0; 
+    }
+
+    .main-navigation ul {
+        gap: 160px;
+    }
+
+    .main-navigation li a {
+        font-size: 28px; 
+    }
+
+    #Home-Top {
+        padding-top: 90px; 
+        min-height: 80vh; 
+    }
+
+    #Logo-Cafe {
+        right: 50px;
+        top: 25%;
+        width: 35%;
+    }
+
+    #main-brand {
+        font-size: 40px;
+        margin-left: 5%;
+        bottom: auto; 
+        top: 35%; 
+        transform: translateY(-50%);
+    }
+
+    #slogan {
+        font-size: 35px;
+        margin-left: 5%;
+        top: 55%; 
+    }
+
+    #Home-Mid {
+        flex-wrap: wrap; 
+        height: auto; 
+        padding: 40px 5%;
+    }
+
+    .fitur {
+        flex-basis: 45%; 
+        max-width: 45%;
+        margin-bottom: 30px;
+    }
+
+    #Home-Bottom {
+        padding-top: 120px;
+        min-height: 80vh; 
+    }
+
+    #Home-Bottom p {
+        font-size: 25px;
+        margin-left: 35%; 
+        margin-right: 5%;
+        top: 25%; 
+        max-width: 60%; 
+    }
+
+    #Products {
+        padding-top: 100px;
+    }
+
+    .purchBtn-Class {
+        margin-top: 30%; 
+        margin-left: 85%; 
+        padding: 40px 40px; 
+        border-radius: 40px;
+        background-size: 50px; 
+    }
+
+    .purchBtn-Class:hover {
+        background-size: 50px;
+    }
+
+    .prod {
+        flex-direction: column; 
+        text-align: center;
+        gap: 20px;
+        padding: 20px;
+        max-width: 95%; 
+    }
+
+    .prod-img img {
+        margin-bottom: 0; 
+        height: 180px;
+        width: 160px;
+    }
+
+    .prod-name {
+        font-size: 28px;
+    }
+
+    .prod-desc {
+        font-size: 18px;
+    }
+    
+    .prod-price {
+        font-size: 20px;
+    }
+
+    .prod-rate {
+        font-size: 16px;
+    }
+
+    #About-Top {
+        margin-top: 80px;
+        min-height: 80vh;
+    }
+
+    #About-History {
+        font-size: 22px;
+        margin-left: 25%; 
+        top: 10%;
+        max-width: 70%;
+    }
+
+    #About-History span {
+        font-size: 40px;
+    }
+
+    #About-History span1, #About-History span2 {
+        font-size: 38px;
+        margin-right: 0;
+    }
+
+    #About-Mid {
+        min-height: 80vh;
+        padding: 40px 5%;
+    }
+
+    #About-Quote {
+        font-size: 36px;
+        margin-top: 8%;
+    }
+
+    #About-Yapping {
+        font-size: 22px;
+    }
+
+    #About-Bottom {
+        padding-top: 100px;
+        min-height: 80vh;
+    }
+
+    #About-End {
+        font-size: 48px;
+        margin-left: 5%;
+        top: 30%;
+        max-width: 60%;
+    }
+}
